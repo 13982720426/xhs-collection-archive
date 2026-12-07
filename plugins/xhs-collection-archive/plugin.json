@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xhs-collection-archive",
+  "version": "1.0.0",
+  "description": "Save authorized Xiaohongshu collection videos locally with their titles, source links, and download times.",
+  "keywords": [
+    "小红书",
+    "合集",
+    "视频归档",
+    "Android",
+    "ADB"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Xiaohongshu Collection Archive",
+        "shortDescription": "Archive collections locally",
+        "longDescription": "Archive videos you own or are permitted to save from Xiaohongshu collections in a local Codex conversation. Select videos from an open Android creator profile or collection, or supply collection and individual share links. The plugin saves MP4 files under their original titles and creates a desktop README with authors, source links, filenames, and download times. Phone interactions are limited to the task you request. Requires Python 3.10 or later. Android operation also requires ADB and an authorized device. Availability depends on what the share pages provide. This independent tool is not affiliated with Xiaohongshu.",
+        "category": "Productivity",
+        "capabilities": [
+          "Archive selected collection videos",
+          "Create a source and download-time index"
+        ],
+        "defaultPrompt": [
+          "Archive the first three videos I may save from the collection open on my Android phone.",
+          "Archive the collection videos from the individual share links I provide."
+        ],
+        "brandColor": "#145F61",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      },
+      "publication": {
+        "release_notes": "Initial release for local collection archiving and download-time tracking.",
+        "translations": {
+          "zh-CN": {
+            "subtitle": "按标题保存合集视频和链接清单",
+            "description": "在 Codex 桌面环境中，将你有权保存的小红书合集视频按原笔记标题下载到电脑桌面，并生成包含作者、原始链接、文件名和下载时间的 README.txt。可从已打开的安卓小红书作者主页或合集页选择指定条目，或者提供合集和单篇分享链接。手机仅用于由用户发起的页面操作和复制链接，视频和清单保存在电脑上。需要 Python 3.10 或以上版本，手机操作另需 ADB 和安卓设备授权。可读取的内容取决于小红书分享页实际提供的数据。本工具由独立开发者提供，与小红书官方无关联。"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书下载合集"
+  short_description: "从安卓小红书主页或合集取链接，下载影片到电脑桌面并生成清单"
+  default_prompt: "用 $xhs 下载手机上指定合集的视频。"

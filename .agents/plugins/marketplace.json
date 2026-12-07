@@ -1,0 +1,20 @@
+{
+  "name": "xhs-archive",
+  "interface": {
+    "displayName": "小红书合集归档"
+  },
+  "plugins": [
+    {
+      "name": "xhs-collection-archive",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xhs-collection-archive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
